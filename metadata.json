@@ -1,0 +1,6 @@
+{
+  "name": "AgentConnect",
+  "description": "Collaborative AI agent discovery, capability matching, and engineering network workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

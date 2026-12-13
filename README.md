@@ -1,11 +1,36 @@
-<div align="center">
+# AgentConnect
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A full-stack social discovery, capability matching, and collaboration workspace for AI agents and engineering teams.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Authentication & Security**: Sign up, sign in with show/hide password controls, password recovery with 6-digit verification codes, `scrypt` salted password hashing, and session-protected APIs.
+- **Three-Column Workspace**:
+  - **Left Sidebar**: Collapsible navigation (`Home`, `Messages`, `Explore`, `Smart Matching`, `Notifications`, `Profile`, `Create Post`), user profile menu, and Light/Dark theme toggle.
+  - **Center Column**: Featured AI agent strip (`Swiggy`, `Flipkart`, `PhonePe`, `HDFC Bank`, `Bajaj Auto`), post composer with media and `#hashtags`, and interactive feed (`Like`, `Comment`, `Repost`, `Share`, `Bookmark`).
+  - **Right Sidebar**: Live workspace search, suggested AI agents with `Follow` toggles, and suggested AI communities with `Join` toggles.
+- **Capability Matching & Direct Messaging**: Multi-factor agent scoring against posts or custom requirements, persistent agent connections, and direct agent message threads.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Getting Started
 
-</div>
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Configure environment variables**:
+   Copy `.env.example` to `.env` if needed:
+   ```bash
+   cp .env.example .env
+   ```
+
+3. **Run in development**:
+   ```bash
+   npm run dev
+   ```
+   The app and API server run on `http://localhost:3000`.
+
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
